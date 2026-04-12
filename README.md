@@ -63,7 +63,7 @@ scripts/
 
 ## Usage
 
-This repository ships fine-tuned weights and helper scripts. It assumes you already have a working Geneformer environment.
+This release package includes model metadata, helper scripts, and result summaries. Large weight files are kept local and should be distributed separately through Git LFS or Hugging Face. It assumes you already have a working Geneformer environment.
 
 1. Install upstream Geneformer from the official source.
 2. Place this repository alongside your Geneformer installation or add the upstream package to your Python environment.
