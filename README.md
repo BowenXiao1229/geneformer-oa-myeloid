@@ -1,15 +1,14 @@
 # Geneformer-OA-Myeloid
 
-A Geneformer-based OA myeloid fine-tuned model suite for synovial single-cell analysis.
+A Geneformer-based OA myeloid fine-tuned model collection for synovial single-cell analysis.
 
-This repository packages two downstream classifiers derived from `ctheodoris/Geneformer` and the key evaluation outputs used in the OA myeloid analysis workflow:
+This repository packages two downstream classifiers derived from `ctheodoris/Geneformer` together with the minimal metadata and evaluation outputs needed to document the released models:
 
 - `disease_classifier`: OA vs Normal classifier trained on GSE216651 synovial myeloid cells.
 - `state_classifier`: synovial myeloid state classifier trained on GSE216651 + GSE152805 with three labels: `Monocyte_like`, `Inflammatory_macrophage`, and `Resident_macrophage`.
 - `results/external_validation`: held-out transfer evaluation on GSE253198.
-- `results/pfkfb3`: matched-null-controlled PFKFB3 perturbation summaries and main figure.
 
-Large binary weight files are better distributed through Git LFS or Hugging Face. The GitHub source repository is therefore structured first around reproducibility materials, model metadata, scripts, and result summaries.
+Large binary weight files are better distributed through Git LFS or Hugging Face. The GitHub source repository is therefore structured around reproducibility materials, model metadata, scripts, and evaluation summaries.
 
 ## Key Results
 
@@ -45,10 +44,6 @@ Large binary weight files are better distributed through Git LFS or Hugging Face
 
 Interpretation: the disease classifier is strong inside the training cohort but shows limited cross-cohort generalization, so it should be treated as a synovium-focused research model rather than a robust cohort-invariant OA classifier.
 
-### 4. PFKFB3 perturbation summary
-
-Matched-null retesting preserved directional shifts in the disease model, but the null-controlled empirical tests did not support a robust PFKFB3-specific effect after multiple-testing correction. The perturbation outputs are provided as analysis results, not as a causal claim.
-
 ## Repository Layout
 
 ```text
@@ -57,7 +52,6 @@ models/
   state_classifier/
 results/
   external_validation/
-  pfkfb3/
 scripts/
 ```
 
@@ -68,8 +62,7 @@ This release package includes model metadata, helper scripts, and result summari
 1. Install upstream Geneformer from the official source.
 2. Place this repository alongside your Geneformer installation or add the upstream package to your Python environment.
 3. Load the fine-tuned model from `models/disease_classifier` or `models/state_classifier`.
-4. Use the scripts in `scripts/` to reproduce input preparation, fine-tuning, validation, and perturbation steps.
-5. After creating an empty GitHub repository, run `publish_to_github.ps1` to push this release repo.
+4. Use the scripts in `scripts/` to reproduce input preparation, fine-tuning, and validation steps.
 
 Minimal loading pattern:
 

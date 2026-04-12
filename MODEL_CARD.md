@@ -58,11 +58,7 @@ Raw count matrices are not redistributed in this repository.
 
 The disease classifier appears highly separable within the GSE216651 training distribution, but transfer to GSE253198 is weak. This suggests that the model captures cohort-specific synovial disease structure and should be used as a hypothesis-generation model, not as a clinically deployable classifier.
 
-The state classifier is intended for research stratification of synovial myeloid cells and for perturbation analyses that contrast inflammatory and resident-like macrophage programs.
-
-## Perturbation Context
-
-PFKFB3 perturbation retesting with matched null genes preserved some directional trends but did not pass null-controlled significance thresholds after correction. Any biological interpretation of PFKFB3 from this repository should therefore be framed as directional and exploratory.
+The state classifier is intended for research stratification of synovial myeloid cells across inflammatory, monocyte-like, and resident-like programs.
 
 ## Limitations
 
