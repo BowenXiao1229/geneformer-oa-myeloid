@@ -64,6 +64,26 @@ This release package includes model metadata, helper scripts, and result summari
 3. Load the fine-tuned model from `models/disease_classifier` or `models/state_classifier`.
 4. Use the scripts in `scripts/` to reproduce input preparation, fine-tuning, and validation steps.
 
+## Weights Distribution
+
+The recommended release pattern is:
+
+- `GitHub`: source repository, model metadata, scripts, evaluation summaries
+- `Hugging Face`: large binary weights
+
+This repository includes a helper script:
+
+```bash
+python scripts/upload_weights_to_hf.py --repo-id <your-hf-username>/geneformer-oa-myeloid
+```
+
+The script uploads both released models:
+
+- `models/disease_classifier/*`
+- `models/state_classifier/*`
+
+By default, it skips the large files if they are missing locally and uploads only the files that exist.
+
 Minimal loading pattern:
 
 ```python

@@ -1,5 +1,6 @@
 anndata
 datasets
+huggingface_hub
 mygene
 numpy
 pandas
