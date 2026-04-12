@@ -1,41 +1,17 @@
 # Model Card
 
-## Model Identity
+## Overview
 
-- Model family: `Geneformer-based downstream classifiers`
-- Base model: `ctheodoris/Geneformer` (`Geneformer-V2-104M`)
-- Domain: human osteoarthritis synovial myeloid single-cell transcriptomes
+Geneformer-OA-Myeloid is a released collection of two downstream classifiers derived from `ctheodoris/Geneformer` (`Geneformer-V2-104M`) for human osteoarthritis synovial myeloid single-cell analysis.
 
 ## Included Models
 
-### Disease classifier
+| Model | Task | Training data | Labels |
+|---|---|---|---|
+| `disease_classifier` | OA vs Normal classification | `GSE216651` | `Normal`, `OA` |
+| `state_classifier` | Synovial myeloid state classification | `GSE216651 + GSE152805` | `Monocyte_like`, `Inflammatory_macrophage`, `Resident_macrophage` |
 
-- Path: `models/disease_classifier`
-- Task: classify `OA` vs `Normal`
-- Training source: `GSE216651`
-- Intended use: score synovial myeloid cells from a Geneformer-compatible tokenized input
-
-### State classifier
-
-- Path: `models/state_classifier`
-- Task: classify synovial myeloid state
-- Labels:
-  - `Monocyte_like`
-  - `Inflammatory_macrophage`
-  - `Resident_macrophage`
-- Training source: `GSE216651 + GSE152805`
-
-## Training Data
-
-The downstream fine-tuning workflow used public human OA single-cell datasets curated into synovial myeloid subsets.
-
-- `GSE216651`: main disease training cohort
-- `GSE152805`: auxiliary synovial state annotation cohort
-- `GSE253198`: external validation cohort only
-
-Raw count matrices are not redistributed in this repository.
-
-## Performance Summary
+## Performance
 
 ### Disease classifier
 
@@ -48,40 +24,32 @@ Raw count matrices are not redistributed in this repository.
 - Internal held-out accuracy: `0.9507`
 - Internal held-out macro-F1: `0.8985`
 
-### External validation of disease classifier on GSE253198
+### External validation
 
-- Accuracy: `0.8146`
-- Macro-F1: `0.4704`
+- Cohort: `GSE253198`
+- OA/Normal transfer accuracy: `0.8146`
+- OA/Normal transfer macro-F1: `0.4704`
 - OA ROC-AUC: `0.5184`
-
-## Interpretation
-
-The disease classifier appears highly separable within the GSE216651 training distribution, but transfer to GSE253198 is weak. This suggests that the model captures cohort-specific synovial disease structure and should be used as a hypothesis-generation model, not as a clinically deployable classifier.
-
-The state classifier is intended for research stratification of synovial myeloid cells across inflammatory, monocyte-like, and resident-like programs.
-
-## Limitations
-
-- Not validated for diagnosis, prognosis, or treatment selection.
-- Not benchmarked across broad tissue, platform, ancestry, or center diversity.
-- Disease generalization outside the source cohort is limited.
-- The state model is a curated label-transfer and fine-tuning construct, not a universally accepted ontology.
 
 ## Intended Use
 
-Appropriate uses:
+- Research use in OA synovial myeloid single-cell datasets
+- Disease-state scoring in related cohorts
+- Cell-state stratification and method development
 
-- OA synovial myeloid representation learning
-- disease-state scoring within related cohorts
-- exploratory in silico perturbation analysis
-- method development and benchmarking
+## Limitations
 
-Inappropriate uses:
+- Not intended for diagnosis, prognosis, or treatment selection
+- Disease classifier transfer outside the source cohort is limited
+- State classifier labels are a curated research taxonomy rather than a universal ontology
+- Raw count matrices are not redistributed in this release
 
-- direct clinical decision support
-- unsupported cross-tissue deployment
-- regulatory or diagnostic claims
+## Data Sources
 
-## License and Upstream Attribution
+- `GSE216651`
+- `GSE152805`
+- `GSE253198`
 
-This repository is distributed under Apache License 2.0 and remains a derivative downstream work of `ctheodoris/Geneformer`.
+## License and Attribution
+
+This release is distributed under Apache License 2.0 as a derivative downstream work of `ctheodoris/Geneformer`.
