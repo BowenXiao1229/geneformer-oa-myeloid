@@ -69,6 +69,7 @@ This repository ships fine-tuned weights and helper scripts. It assumes you alre
 2. Place this repository alongside your Geneformer installation or add the upstream package to your Python environment.
 3. Load the fine-tuned model from `models/disease_classifier` or `models/state_classifier`.
 4. Use the scripts in `scripts/` to reproduce input preparation, fine-tuning, validation, and perturbation steps.
+5. After creating an empty GitHub repository, run `publish_to_github.ps1` to push this release repo.
 
 Minimal loading pattern:
 
