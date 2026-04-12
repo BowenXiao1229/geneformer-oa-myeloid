@@ -1,0 +1,21 @@
+{
+  "conf_matrix": {
+    "Monocyte_like": {
+      "Monocyte_like": 24.0,
+      "Inflammatory_macrophage": 0.0,
+      "Resident_macrophage": 12.0
+    },
+    "Inflammatory_macrophage": {
+      "Monocyte_like": 0.0,
+      "Inflammatory_macrophage": 190.0,
+      "Resident_macrophage": 12.0
+    },
+    "Resident_macrophage": {
+      "Monocyte_like": 1.0,
+      "Inflammatory_macrophage": 10.0,
+      "Resident_macrophage": 461.0
+    }
+  },
+  "macro_f1": 0.8985287516543053,
+  "acc": 0.9507042253521126
+}

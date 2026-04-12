@@ -1,0 +1,18 @@
+This repository contains derivative downstream model weights, helper scripts,
+and result summaries built from the Geneformer project.
+
+Upstream project:
+  Geneformer
+  Copyright 2024 The Geneformer authors
+  Source: https://huggingface.co/ctheodoris/Geneformer
+
+Derivative work in this repository:
+  Geneformer-OA-Myeloid
+  Fine-tuned on public osteoarthritis synovial single-cell datasets including
+  GSE216651 and GSE152805, with external validation on GSE253198.
+
+This repository should be described as a Geneformer-based OA myeloid
+fine-tuned model suite, not as an independent foundation model unrelated to
+Geneformer.
+
+No raw GEO count matrices are redistributed here.

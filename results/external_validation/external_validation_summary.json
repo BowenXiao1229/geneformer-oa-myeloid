@@ -1,0 +1,46 @@
+{
+  "accuracy": 0.8145590846320774,
+  "macro_f1": 0.4703734361694108,
+  "roc_auc_oa": 0.5184285727132927,
+  "n_obs": 15207,
+  "condition_counts": {
+    "OA": 13082,
+    "Normal": 2125
+  },
+  "classification_report": {
+    "Normal": {
+      "precision": 0.07776427703523693,
+      "recall": 0.03011764705882353,
+      "f1-score": 0.04341926729986431,
+      "support": 2125.0
+    },
+    "OA": {
+      "precision": 0.8567157953281423,
+      "recall": 0.9419813484176731,
+      "f1-score": 0.8973276050389573,
+      "support": 13082.0
+    },
+    "accuracy": 0.8145590846320774,
+    "macro avg": {
+      "precision": 0.46724003618168963,
+      "recall": 0.48604949773824835,
+      "f1-score": 0.4703734361694108,
+      "support": 15207.0
+    },
+    "weighted avg": {
+      "precision": 0.7478664511858116,
+      "recall": 0.8145590846320774,
+      "f1-score": 0.7780039239910468,
+      "support": 15207.0
+    }
+  },
+  "confusion_matrix_csv": "D:\\Python\\geneformer_oa\\output\\gse253198_external_validation\\external_validation_confusion_matrix.csv",
+  "predictions_csv": "D:\\Python\\geneformer_oa\\output\\gse253198_external_validation\\external_validation_predictions.csv",
+  "sample_summary_csv": "D:\\Python\\geneformer_oa\\output\\gse253198_external_validation\\external_validation_sample_summary.csv",
+  "model_dir": "D:\\Python\\geneformer_oa\\output\\gse216651_condition_train_only\\finetune\\260407_geneformer_cellClassifier_oa_myeloid_cell_classifier\\ksplit1",
+  "labeled_dataset": "D:\\Python\\geneformer_oa\\output\\gse253198_external_validation\\finetune\\oa_myeloid_labeled.dataset",
+  "id_class_dict": {
+    "0": "Normal",
+    "1": "OA"
+  }
+}

@@ -1,0 +1,10 @@
+anndata
+datasets
+mygene
+numpy
+pandas
+scanpy
+scipy
+statsmodels
+torch
+transformers

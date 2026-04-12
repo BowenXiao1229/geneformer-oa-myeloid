@@ -1,0 +1,21 @@
+{
+  "disease": {
+    "delete_delta_vs_null": -0.0002925589573737,
+    "delete_fdr": 0.2222222222222222,
+    "overexpress_delta_vs_null": 0.0010887582822389,
+    "overexpress_fdr": 0.1604938271604938,
+    "summary": "Increasing focused cells to 400 and null genes to 80 preserved the OA->Normal direction for PFKFB3 overexpression, but did not yield matched-null significance."
+  },
+  "state": {
+    "delete_resident_delta_vs_null": 0.0010976329004947,
+    "delete_monocyte_delta_vs_null": 0.0003933052933117,
+    "overexpress_resident_delta_vs_null": -0.0004103974950794,
+    "overexpress_monocyte_delta_vs_null": -0.0008911539944755,
+    "summary": "State-level retest remains directionally resident-leaning for delete, but matched-null control still does not support a robust PFKFB3-specific effect."
+  },
+  "gene_level": {
+    "disease_fdr_lt_0_1": 0,
+    "state_fdr_lt_0_1": 0,
+    "summary": "No downstream genes survive FDR correction in the retest either."
+  }
+}
