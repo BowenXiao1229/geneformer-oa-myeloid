@@ -1,5 +1,7 @@
 ---
-license: apache-2.0
+license: other
+license_name: mitnc-1.0
+license_link: LICENSE
 library_name: transformers
 base_model: ctheodoris/Geneformer
 datasets:
@@ -91,7 +93,9 @@ This release does not redistribute raw single-cell count matrices. The released 
 
 ## License and Attribution
 
-This release is distributed under Apache License 2.0 as a derivative downstream work of `ctheodoris/Geneformer`.
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
+This repository and its downstream modifications and release artifacts are licensed under the [MIT + NO CLAUDE License (`MITNC-1.0`)](./LICENSE) (source-available). The upstream foundation model `ctheodoris/Geneformer` remains subject to its original [Apache License 2.0](./LICENSE-UPSTREAM-APACHE-2.0) and [NOTICE](./NOTICE).
 
 - Upstream foundation model: `ctheodoris/Geneformer`
 - Proper description: `A Geneformer-based OA myeloid fine-tuned model collection`

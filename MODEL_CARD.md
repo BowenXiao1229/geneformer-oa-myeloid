@@ -52,4 +52,4 @@ Geneformer-OA-Myeloid is a released collection of two downstream classifiers der
 
 ## License and Attribution
 
-This release is distributed under Apache License 2.0 as a derivative downstream work of `ctheodoris/Geneformer`.
+This repository and its downstream modifications and release artifacts are licensed under the [MIT + NO CLAUDE License (`MITNC-1.0`)](./LICENSE) (source-available). The upstream foundation model `ctheodoris/Geneformer` remains subject to its original [Apache License 2.0](./LICENSE-UPSTREAM-APACHE-2.0) and [NOTICE](./NOTICE).
